@@ -1,0 +1,176 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial;
+}
+
+/* HEADER */
+header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 50px;
+border-bottom: 3px solid black;
+}
+
+nav a{
+margin-left: 20px;
+text-decoration: none;
+color: black;
+font-weight: 500;
+}
+
+/* BANNER */
+.banner{
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #e8dede;
+margin: 30px;
+padding: 40px;
+}
+
+.banner img{
+width: 350px;
+}
+
+.banner-text h1{
+font-size: 32px;
+font-weight: bold;
+}
+
+.banner-text p{
+font-size: 20px;
+margin: 10px 0;
+}
+
+/* BUTTON */
+button{
+background: #ff5a5a;
+border: none;
+padding: 10px 20px;
+color: white;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover{
+opacity: 0.8;
+}
+
+/* PRODUCTS */
+.products{
+text-align: center;
+}
+
+.products h2{
+margin: 20px 0;
+}
+
+.product-list{
+display: flex;
+justify-content: space-around;
+gap: 20px;
+margin: 20px;
+}
+
+.card{
+background: #f3dede;
+padding: 20px;
+width: 200px;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.card:hover{
+transform: scale(1.05);
+}
+
+.card img{
+width: 100%;
+height: 120px;
+object-fit: cover;
+}
+
+.card p{
+color: red;
+margin: 10px 0;
+font-weight: bold;
+}
+
+/* SALE */
+.sale{
+position: relative;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #e6e6b3;
+margin: 30px;
+padding: 40px;
+height: 300px;
+}
+
+.sale img{
+width: 320px;
+}
+
+/* TAM GIÁC */
+.tri{
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-bottom: 20px solid orange;
+    position: absolute;
+    transform-origin: center;
+}
+
+/* tam giác trên */
+.t1{
+    left: 58%;
+    top: 35%;
+    transform: rotate(10deg);
+}
+
+/* tam giác giữa */
+.t2{
+    left: 62%;
+    top: 55%;
+    transform: rotate(140deg);
+}
+
+/* tam giác dưới */
+.t3{
+    left: 55%;
+    top: 65%;
+    transform: rotate(-120deg);
+}
+
+/* FOOTER */
+footer{
+background: gray;
+color: white;
+display: flex;
+justify-content: space-around;
+padding: 30px;
+}
+
+footer h3{
+margin-bottom: 10px;
+}
+
+footer ul{
+list-style: none;
+}
+
+footer li{
+margin-bottom: 5px;
+}
+
+/* ICON */
+footer i{
+margin-left: 10px;
+font-size: 18px;
+}
